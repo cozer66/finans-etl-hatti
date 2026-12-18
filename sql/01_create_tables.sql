@@ -35,7 +35,7 @@ CREATE TABLE dbo.fiyat_gecmisi (
     CONSTRAINT CK_fiyat_gecmisi_acilis_pozitif 
     CHECK (acilis IS NULL OR acilis>0),
     CONSTRAINT CK_fiyat_gecmisi_hacim_negatif_olamaz
-    CHECK(hacim IS NULL OR hacim>=o)
+    CHECK(hacim IS NULL OR hacim>=0)
     );
     END;
     GO
